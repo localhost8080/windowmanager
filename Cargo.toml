@@ -1,0 +1,8 @@
+[package]
+name = "xwm"
+version = "0.0.1"
+edition = "2021"
+description = "X11 window manager that speaks the raw protocol, no Xlib"
+license = "MIT"
+
+[dependencies]
